@@ -40,17 +40,16 @@
   "blocks": [
     {
       "type": "text",
-      "span": "half",
       "kicker": "01 // contexto",
-      "title": "El problema",
+      "title": "JSON que cumple tu schema",
       "body": [
-        "En n8n, sacar datos de un correo o un PDF con un LLM devolvía texto que a veces no era JSON válido, y el flujo se rompía más adelante.",
-        "Este nodo usa Structured Outputs de OpenAI con tu JSON Schema y valida la respuesta antes de pasarla."
+        "En agosto de 2024 OpenAI lanzó Structured Outputs: con strict: true, la respuesta del modelo se ajusta al JSON Schema que le das. En sus pruebas con schemas complejos, gpt-4o-2024-08-06 llegó a 100%, contra menos de 40% de gpt-4-0613.",
+        "En n8n, sacar datos de un correo o un PDF con un LLM devolvía texto que a veces no era JSON válido, y el flujo se rompía varios nodos después. Este nodo de la comunidad manda tu texto a Chat Completions con tu schema en response_format y modo estricto. Luego valida la respuesta con AJV: convierte tipos, aplica valores por defecto y quita campos que el schema no declara. A la salida entrega el objeto y la lista de errores, si los hay.",
+        "Se publicó en npm en abril de 2025. Como nodo de la comunidad, se instala desde Settings → Community Nodes en instancias self-hosted de n8n. La versión 0.1.18, de julio de 2025, ofrece modelos como gpt-4.1, gpt-4o y gpt-4o-mini. Entre diciembre de 2025 y diciembre de 2026 tuvo 1,793 descargas."
       ]
     },
     {
       "type": "steps",
-      "span": "half",
       "kicker": "02 // flujo",
       "title": "Del texto al JSON",
       "items": [
