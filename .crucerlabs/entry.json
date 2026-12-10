@@ -1,0 +1,102 @@
+{
+  "$schema": "https://crucerlabs.com/schema/v1.json",
+  "kind": "build",
+  "slug": "n8n-structured-outputs",
+  "title": "OpenAI Structured Outputs para n8n",
+  "area": "/llm · automatización",
+  "status": "publicado en npm",
+  "year": 2025,
+  "tagline": "Un nodo de n8n que convierte texto libre en JSON que cumple tu schema, validado antes de seguir el flujo.",
+  "links": [
+    {
+      "label": "npm ↗",
+      "url": "https://www.npmjs.com/package/n8n-nodes-openai-structured-outputs"
+    },
+    {
+      "label": "/github ↗",
+      "url": "https://github.com/crucerlabs/n8n-nodes-openai-structured-outputs"
+    }
+  ],
+  "facts": [
+    {
+      "label": "descargas",
+      "value": "~1,800 en el último año"
+    },
+    {
+      "label": "versión",
+      "value": "0.1.18"
+    },
+    {
+      "label": "stack",
+      "value": "TypeScript · AJV · API de OpenAI"
+    }
+  ],
+  "highlight": {
+    "value": "~1,800",
+    "label": "descargas en npm",
+    "note": "en el último año"
+  },
+  "cover": "n8n-nodo.webp",
+  "blocks": [
+    {
+      "type": "text",
+      "span": "half",
+      "kicker": "01 // contexto",
+      "title": "El problema",
+      "body": [
+        "En n8n, sacar datos de un correo o un PDF con un LLM devolvía texto que a veces no era JSON válido, y el flujo se rompía más adelante.",
+        "Este nodo usa Structured Outputs de OpenAI con tu JSON Schema y valida la respuesta antes de pasarla."
+      ]
+    },
+    {
+      "type": "steps",
+      "span": "half",
+      "kicker": "02 // flujo",
+      "title": "Del texto al JSON",
+      "items": [
+        {
+          "title": "Texto",
+          "body": "correo, nota o documento"
+        },
+        {
+          "title": "Schema",
+          "body": "lo que esperas obtener"
+        },
+        {
+          "title": "OpenAI",
+          "body": "responde con ese formato"
+        },
+        {
+          "title": "Validación",
+          "body": "AJV corrige tipos y quita campos de más"
+        },
+        {
+          "title": "JSON",
+          "body": "listo para el siguiente nodo"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "kicker": "03 // ejemplo",
+      "title": "Cómo se ve",
+      "items": [
+        {
+          "src": "n8n-nodo.webp",
+          "caption": "una factura que llega por correo y termina como fila (ilustración)"
+        }
+      ]
+    },
+    {
+      "type": "people",
+      "kicker": "04 // quién lo hizo",
+      "title": "Equipo",
+      "people": [
+        {
+          "name": "Diego Cruz",
+          "handle": "SebasCrucer"
+        }
+      ]
+    }
+  ]
+}
