@@ -1,12 +1,18 @@
 {
-  "$schema": "https://crucerlabs.com/schema/v1.json",
+  "$schema": "https://crucerlabs.com/schema/v2/entry.json",
   "kind": "build",
   "slug": "n8n-structured-outputs",
-  "title": "OpenAI Structured Outputs para n8n",
-  "area": "/llm · automatización",
-  "status": "publicado en npm",
-  "year": 2025,
-  "tagline": "Un nodo de n8n que convierte texto libre en JSON que cumple tu schema, validado antes de seguir el flujo.",
+  "name": "OpenAI Structured Outputs para n8n",
+  "description": "Un nodo de n8n que convierte texto libre en JSON que cumple tu schema, validado antes de seguir el flujo.",
+  "date": "2025",
+  "category": "llm",
+  "keywords": [
+    "automatización"
+  ],
+  "image": "n8n-nodo.webp",
+  "badges": [
+    "publicado en npm"
+  ],
   "links": [
     {
       "label": "npm ↗",
@@ -36,7 +42,6 @@
     "label": "descargas en npm",
     "note": "en el último año"
   },
-  "cover": "n8n-nodo.webp",
   "blocks": [
     {
       "type": "text",
@@ -49,7 +54,7 @@
       ]
     },
     {
-      "type": "steps",
+      "type": "list",
       "kicker": "02 // flujo",
       "title": "Del texto al JSON",
       "items": [
@@ -73,7 +78,8 @@
           "title": "JSON",
           "body": "listo para el siguiente nodo"
         }
-      ]
+      ],
+      "numbered": true
     },
     {
       "type": "gallery",
