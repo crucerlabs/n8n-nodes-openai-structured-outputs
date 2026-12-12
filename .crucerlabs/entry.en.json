@@ -1,0 +1,108 @@
+{
+  "$schema": "https://crucerlabs.com/schema/v2/entry.json",
+  "inLanguage": "en",
+  "kind": "build",
+  "slug": "n8n-structured-outputs",
+  "name": "OpenAI Structured Outputs for n8n",
+  "description": "An n8n node that turns free text into JSON that matches your schema, validated before the workflow moves on.",
+  "date": "2025",
+  "category": "llm",
+  "keywords": [
+    "automation"
+  ],
+  "image": "n8n-nodo.webp",
+  "badges": [
+    "published on npm"
+  ],
+  "links": [
+    {
+      "label": "npm ↗",
+      "url": "https://www.npmjs.com/package/n8n-nodes-openai-structured-outputs"
+    },
+    {
+      "label": "/github ↗",
+      "url": "https://github.com/crucerlabs/n8n-nodes-openai-structured-outputs"
+    }
+  ],
+  "facts": [
+    {
+      "label": "downloads",
+      "value": "~1,800 in the last year"
+    },
+    {
+      "label": "version",
+      "value": "0.1.18"
+    },
+    {
+      "label": "stack",
+      "value": "TypeScript · AJV · OpenAI API"
+    }
+  ],
+  "highlight": {
+    "value": "~1,800",
+    "label": "downloads on npm",
+    "note": "in the last year"
+  },
+  "blocks": [
+    {
+      "type": "text",
+      "kicker": "01 // context",
+      "title": "JSON that matches your schema",
+      "body": [
+        "In August 2024 OpenAI launched Structured Outputs: with strict: true, the model's response conforms to the JSON Schema you give it. In their tests with complex schemas, gpt-4o-2024-08-06 reached 100%, against less than 40% for gpt-4-0613.",
+        "In n8n, extracting data from an email or a PDF with an LLM returned text that sometimes wasn't valid JSON, and the workflow broke several nodes later. This community node sends your text to Chat Completions with your schema in response_format and strict mode. Then it validates the response with AJV: it coerces types, applies defaults and removes fields the schema doesn't declare. Its output is the object and the list of errors, if any.",
+        "It was published on npm in April 2025. As a community node, it installs from Settings → Community Nodes on self-hosted n8n instances. Version 0.1.18, from July 2025, offers models such as gpt-4.1, gpt-4o and gpt-4o-mini. Between December 2025 and December 2026 it had 1,793 downloads."
+      ]
+    },
+    {
+      "type": "list",
+      "kicker": "02 // flow",
+      "title": "From text to JSON",
+      "items": [
+        {
+          "title": "Text",
+          "body": "email, note or document"
+        },
+        {
+          "title": "Schema",
+          "body": "what you expect to get"
+        },
+        {
+          "title": "OpenAI",
+          "body": "answers in that format"
+        },
+        {
+          "title": "Validation",
+          "body": "AJV fixes types and removes extra fields"
+        },
+        {
+          "title": "JSON",
+          "body": "ready for the next node"
+        }
+      ],
+      "numbered": true
+    },
+    {
+      "type": "gallery",
+      "kicker": "03 // example",
+      "title": "What it looks like",
+      "items": [
+        {
+          "src": "n8n-nodo.webp",
+          "caption": "an invoice that arrives by email and ends up as a row (illustration)"
+        }
+      ]
+    },
+    {
+      "type": "people",
+      "kicker": "04 // who built it",
+      "title": "Team",
+      "people": [
+        {
+          "name": "Diego Cruz",
+          "handle": "SebasCrucer"
+        }
+      ]
+    }
+  ]
+}
